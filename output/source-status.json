@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:45:02.237762+00:00",
+  "generated_at": "2027-01-02T00:14:40.652762+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 169,
+      "received": 170,
       "added": 2
     },
     {
@@ -69,8 +69,8 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 169,
-      "added": 0
+      "received": 170,
+      "added": 2
     }
   ]
 }
